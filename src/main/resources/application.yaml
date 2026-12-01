@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: TravelRecommendations
+server:
+  port: 8869
+llm:
+  base-url: http://127.0.0.1:3425
+  model: aihubmix/deepseek-v4.1-flash-1017
+  api-key: sk-Bb4SAzzp16fGSCoi3cE4AcD7BdEe4a1b9a90Ae30468a3772
